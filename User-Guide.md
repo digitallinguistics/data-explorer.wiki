@@ -1,0 +1,2 @@
+- Permissions on Languages take precedence over permissions on Projects.
+  - If a project is public, but a language within that project is private, the language will be displayed in the project's languages list, but the user will receive a permission error when they go to that link. Likewise, lexemes for that language will not be shown.
